@@ -5,7 +5,7 @@ namespace App\Livewire\Users;
 use Livewire\Component;
 use App\Models\User;
 
-class Table extends Component
+class UTable extends Component
 {
     public $users;
 

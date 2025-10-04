@@ -4,9 +4,12 @@ use App\Livewire\Settings\Appearance;
 use App\Livewire\Settings\Password;
 use App\Livewire\Settings\Profile;
 use Illuminate\Support\Facades\Route;
-use App\Livewire\Users\Table;
+use App\Livewire\Users\UTable;
+use App\Livewire\Posts\Table;
 
-Route::get('/users', Table::class);
+Route::get('/posts', Table::class);
+
+Route::get('/users', UTable::class);
 
 Route::get('/', function () {
     return view('welcome');

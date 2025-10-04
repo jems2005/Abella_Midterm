@@ -11,9 +11,9 @@
         <tbody class="divide-y divide-gray-200">
             @foreach($users as $user)
                 <tr>
-                    <td class="px-6 py-4 text-center">{{ $user->id }}</td>
-                    <td class="px-6 py-4 text-center">{{ $user->name }}</td>
-                    <td class="px-6 py-4 text-center">{{ $user->email }}</td>
+                    <td class="border px-6 py-4 text-center">{{ $user->id }}</td>
+                    <td class="border px-6 py-4 text-center">{{ $user->name }}</td>
+                    <td class="border px-6 py-4 text-center">{{ $user->email }}</td>
                 </tr>
             @endforeach
         </tbody>
